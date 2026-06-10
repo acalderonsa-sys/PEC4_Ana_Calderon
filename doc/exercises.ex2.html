@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module exercises.ex2</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="exercises.html" class="white">exercises</a>.ex2</strong></td>
+<td class="extra"><a href="../src">index</a><br><a href="file:c%3A%5Cusers%5Cana%5Cdesktop%5Cpec4_ana_calderon%5Csrc%5Cexercises%5Cex2.py">c:\users\ana\desktop\pec4_ana_calderon\src\exercises\ex2.py</a></td></tr></table>
+    <p><span class="code">Ex2&nbsp;:&nbsp;Análisis&nbsp;de&nbsp;los&nbsp;partidos&nbsp;totales&nbsp;jugados<br>
+&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Este&nbsp;módulo&nbsp;contiene&nbsp;funciones&nbsp;para:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Calcular&nbsp;el&nbsp;número&nbsp;total&nbsp;de&nbsp;partidos&nbsp;jugados&nbsp;por&nbsp;cada&nbsp;equipo&nbsp;en&nbsp;cada&nbsp;año.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Identificar&nbsp;los&nbsp;equipos&nbsp;que&nbsp;se&nbsp;encuentran&nbsp;en&nbsp;primera&nbsp;división&nbsp;durante&nbsp;más&nbsp;tiempo.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Visualizar&nbsp;los&nbsp;partidos&nbsp;totales&nbsp;por&nbsp;equipo&nbsp;mediante&nbsp;un&nbsp;gráfico&nbsp;de&nbsp;barras.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="config.html">config</a><br>
+</td><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"><a href="matplotlib.pyplot.html">matplotlib.pyplot</a><br>
+</td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-plot_matches_team_total"><strong>plot_matches_team_total</strong></a>(matches_team_total) -&gt; None</dt><dd><span class="code">Genera&nbsp;un&nbsp;diagrama&nbsp;de&nbsp;barras&nbsp;(bar)&nbsp;para&nbsp;visualizar&nbsp;el&nbsp;número&nbsp;de<br>
+partidos&nbsp;jugador&nbsp;por&nbsp;cada&nbsp;equipo.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;matches_team_total&nbsp;:&nbsp;DataFrame<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;None</span></dd></dl>
+ <dl><dt><a name="-total_matches"><strong>total_matches</strong></a>(data) -&gt; pandas.DataFrame</dt><dd><span class="code">Calcula&nbsp;el&nbsp;número&nbsp;total&nbsp;de&nbsp;partidos&nbsp;jugados&nbsp;por&nbsp;cada&nbsp;equipo.<br>
+&nbsp;<br>
+La&nbsp;función&nbsp;recorre&nbsp;el&nbsp;DataFrame&nbsp;de&nbsp;entrada&nbsp;y&nbsp;cuenta&nbsp;cuántas&nbsp;veces<br>
+aparece&nbsp;cada&nbsp;equipo&nbsp;tanto&nbsp;como&nbsp;local&nbsp;(HomeTeam)&nbsp;como&nbsp;visitante&nbsp;(AwayTeam).<br>
+Finalmente,&nbsp;genera&nbsp;un&nbsp;nuevo&nbsp;DataFrame&nbsp;con&nbsp;el&nbsp;total&nbsp;de&nbsp;partidos<br>
+que&nbsp;ha&nbsp;jugado&nbsp;cada&nbsp;equipo.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;:&nbsp;DataFrame<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;matches_team_total&nbsp;:&nbsp;DataFrame</span></dd></dl>
+</td></tr></table>
+</body></html>

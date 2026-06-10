@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module exercises.ex5</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="exercises.html" class="white">exercises</a>.ex5</strong></td>
+<td class="extra"><a href="../src">index</a><br><a href="file:c%3A%5Cusers%5Cana%5Cdesktop%5Cpec4_ana_calderon%5Csrc%5Cexercises%5Cex5.py">c:\users\ana\desktop\pec4_ana_calderon\src\exercises\ex5.py</a></td></tr></table>
+    <p><span class="code">Ex5:&nbsp;Clasificación&nbsp;global&nbsp;1995-2025<br>
+&nbsp;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Este&nbsp;módulo&nbsp;contiene&nbsp;funciones&nbsp;para:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Asignar&nbsp;los&nbsp;puntos&nbsp;a&nbsp;cada&nbsp;equipo&nbsp;según&nbsp;el&nbsp;resultado.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;puntos&nbsp;acumulados&nbsp;por&nbsp;cada&nbsp;equipo.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-&nbsp;Determinar&nbsp;el&nbsp;equipo&nbsp;ganador&nbsp;de&nbsp;la&nbsp;liga&nbsp;y&nbsp;sus&nbsp;puntos.</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_points"><strong>add_points</strong></a>(data) -&gt; pandas.DataFrame</dt><dd><span class="code">La&nbsp;función&nbsp;añade&nbsp;al&nbsp;dataset&nbsp;dos&nbsp;nuevas&nbsp;columnas&nbsp;'points_home'&nbsp;y&nbsp;'points_away'.<br>
+&nbsp;<br>
+Estas&nbsp;columnas&nbsp;son&nbsp;los&nbsp;puntos&nbsp;obtenidos&nbsp;por&nbsp;cada&nbsp;equipo,&nbsp;los&nbsp;valores&nbsp;que&nbsp;pueden&nbsp;coger&nbsp;son:<br>
+-&nbsp;Victoria&nbsp;local:&nbsp;3&nbsp;puntos&nbsp;para&nbsp;el&nbsp;local,&nbsp;0&nbsp;para&nbsp;el&nbsp;visitante.<br>
+-&nbsp;Victoria&nbsp;visitante:&nbsp;0&nbsp;puntos&nbsp;para&nbsp;el&nbsp;local,&nbsp;3&nbsp;para&nbsp;el&nbsp;visitante.<br>
+-&nbsp;Empate:&nbsp;1&nbsp;punto&nbsp;para&nbsp;cada&nbsp;equipo.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data:&nbsp;DataFrame<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data:&nbsp;DataFrame</span></dd></dl>
+ <dl><dt><a name="-alltime_winner"><strong>alltime_winner</strong></a>(df_total_points_by_team) -&gt; pandas.Series</dt><dd><span class="code">La&nbsp;función&nbsp;devuelve&nbsp;el&nbsp;ganador&nbsp;de&nbsp;esta&nbsp;liga&nbsp;histórica,<br>
+es&nbsp;decir&nbsp;el&nbsp;equipo&nbsp;que&nbsp;ha&nbsp;acumulado&nbsp;más&nbsp;puntos.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;df_total_points_by_team&nbsp;:&nbsp;DataFrame<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;winner&nbsp;:&nbsp;Series&nbsp;(ganador&nbsp;de&nbsp;la&nbsp;liga&nbsp;y&nbsp;sus&nbsp;puntos)</span></dd></dl>
+ <dl><dt><a name="-fun_total_points"><strong>fun_total_points</strong></a>(data) -&gt; tuple[pandas.DataFrame, pandas.DataFrame]</dt><dd><span class="code">La&nbsp;función&nbsp;suma&nbsp;los&nbsp;puntos&nbsp;obtenidos&nbsp;por&nbsp;cada&nbsp;equipo&nbsp;como&nbsp;local&nbsp;y&nbsp;como&nbsp;visitante&nbsp;desde&nbsp;1995<br>
+utilizando&nbsp;las&nbsp;columnas&nbsp;'points_home'&nbsp;y&nbsp;'points_away'.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;data&nbsp;=&nbsp;DataFrame<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Tuple:&nbsp;Una&nbsp;serie&nbsp;[total_points_by_team]&nbsp;y&nbsp;un&nbsp;dataframe&nbsp;[df_total_points_by_team]</span></dd></dl>
+</td></tr></table>
+</body></html>
