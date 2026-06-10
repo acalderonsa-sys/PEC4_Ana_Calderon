@@ -34,4 +34,5 @@ class TestFunTotalGoals(unittest.TestCase):
 
 
 if __name__ == "__main__":
+    hs
     unittest.main()

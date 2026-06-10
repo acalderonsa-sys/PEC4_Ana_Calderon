@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="Black">
+<<<<<<< HEAD
     <option name="sdkName" value="Python 3.13 (PEC4_Ana_Calderon)" />
   </component>
   <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (PEC4_Ana_Calderon)" project-jdk-type="Python SDK" />
+=======
+    <option name="sdkName" value="Python 3.13 (pycharm)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.13 (Python)" project-jdk-type="Python SDK" />
+>>>>>>> 38d4db99b9b5e9e901b63afd29c642b29fa23dc8
 </project>
