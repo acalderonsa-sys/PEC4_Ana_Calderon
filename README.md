@@ -55,7 +55,7 @@ Activamos el entorno virtual:
 
 
 ## Requerimientos:
-En el fichero requirements se encuentran todas las librerías utilizadas en este proyecto son su versión.
+En el fichero requirements se encuentran todas las librerías utilizadas en este proyecto con su versión.
 Para poder instalar las librerías es necesario ejecutar el siguiente comando:
     
     pip install -r requirements.txt 
@@ -71,7 +71,7 @@ Los ejercicios pueden ejecutarse de forma progresiva de la siguiente manera:
     python main.py -ex 3
     ...
 
-En caso de que queramos llamar a todos los ejercicios haremos:
+En caso de querer llamar a todos los ejercicios sería de la siguiente manera:
 
     python main.py -ex 7
 
@@ -94,12 +94,14 @@ Para generar la documentación con pydoc se han ejecutado los siguientes comando
 *     python -m pydoc -w exercises.ex6
 *     python -m pydoc -w exercises.ex7
 *     python -m pydoc -w main
+La información creada eestá almacenada een la carpeta `doc/`
 
 ## Test:
 Los tests del proyecto están implementados con `unittest` y se encuentran en la carpeta `tests/`.
 Se ha creado un test para el ejercicio 6 para la función fun_total_goals_by_team donde se comprueba:
+
     - la información de salida sea un número
-    - realice correctamente la suma entre los goles de visitantes y los goles de locales
+    - se realice correctamente la suma entre los goles de visitantes y los goles de locales
 
 ## Comandos para subir el proyecto a Github:
     git init
