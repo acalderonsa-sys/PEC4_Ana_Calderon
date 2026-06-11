@@ -108,4 +108,4 @@ Se ha creado un test para el ejercicio 6 para la función fun_total_goals_by_tea
     git add .
     git commit -m " "
     git remote add origin https://github.com/acalderonsa-sys/PEC4_Ana_Calderon.git
-    git push -u origin main 
+    git push origin master
